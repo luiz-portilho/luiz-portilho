@@ -1,18 +1,33 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e7490,100:06b6d4&height=110&section=header&text=Luiz-Portilho&fontSize=36&fontColor=ffffff&fontAlign=8&fontAlignY=50&desc=Frontend%20•%20Python%20•%20JavaScript%20•%20Cyber%20Security&descSize=15&descAlign=8&descAlignY=72" alt="Banner" />
 
-Crio sites e sistemas com foco em quatro áreas:
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7f1d1d,100:dc2626&height=110&section=header&text=Luiz-Portilho&fontSize=36&fontColor=ffffff&fontAlign=8&fontAlignY=50&desc=Frontend%20•%20Python%20•%20JavaScript%20•%20C%2B%2B&descSize=15&descAlign=8&descAlignY=72" alt="Banner" />
 
-- **Frontend:** interfaces rápidas, responsivas e bem acabadas
-- **Python:** automação, scripts e análise de dados
-- **JavaScript (backend):** APIs e servidores com Node.js
-- **Cyber Security:** segurança de aplicações e testes de vulnerabilidades
+## Sobre mim
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,linux,git&theme=light" alt="Skills" />
+Desenvolvedor apaixonado por tecnologia, criando sites, sistemas e soluções digitais.
 
-[![Email](https://img.shields.io/badge/Email-06b6d4?style=flat-square&logo=gmail&logoColor=white)](mailto:seuemail@exemplo.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0e7490?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/55SEUNUMERO)
+- **Frontend:** interfaces modernas, responsivas e intuitivas.
+- **Python:** automação, scripts e análise de dados.
+- **JavaScript:** desenvolvimento web, APIs e Node.js.
+- **C++:** programação e desenvolvimento de aplicações.
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&hide_border=true&title_color=0e7490&icon_color=06b6d4&text_color=374151&bg_color=ffffff" alt="Stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&hide_border=true&title_color=0e7490&text_color=374151&bg_color=ffffff" alt="Linguagens" />
+## Tecnologias
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06b6d4,100:0e7490&height=40&section=footer" alt="Footer" />
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,cpp,git&theme=light" alt="Skills" />
+
+## Contato
+
+[![Email](https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luiz.portilho.dev@gmail.com)
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-B91C1C?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5562994466301)
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Luiz-Portilho&show_icons=true&hide_border=true&title_color=dc2626&icon_color=ef4444&text_color=374151&bg_color=ffffff" alt="GitHub Stats" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luiz-Portilho&layout=compact&hide_border=true&title_color=dc2626&text_color=374151&bg_color=ffffff" alt="Linguagens mais usadas" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:dc2626,100:7f1d1d&height=40&section=footer" alt="Footer" />
